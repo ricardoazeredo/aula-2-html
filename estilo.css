@@ -53,3 +53,48 @@ p{
     background-color: #51d46a;
     color: #fff;
 }
+
+.form-page{
+    background-color:#a3a1a1;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-login{
+    background-color: #ececec;
+    border-radius: 10px;
+    width: 200px;
+    height:260px;
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   
+
+}
+
+.form-login h3{
+    text-align: center;
+}
+
+.form-login #botao {
+    background-color: #4caf50;
+    color: #fff;
+    margin-top: 10px;
+    border: none;
+    height: 25px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.form-login .inputs {
+    margin:5px 0 0 0;
+}
+
+.texto {
+    border: 1px solid #3e81fd;
+    border-radius: 3px;
+    padding: 2px;
+}
