@@ -30,6 +30,26 @@ p{
 }
 
 .botao{
-    background-color:green;
+    background-color:#4caf50;
     color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.botao:hover{
+    background-color: #a50ac8;
+}
+
+.tabela-preco{
+    width:100%;
+    border:1px solid #000;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.tabela-preco tr th{
+    background-color: #51d46a;
+    color: #fff;
 }
